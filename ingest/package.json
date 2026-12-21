@@ -23,13 +23,13 @@
   "dependencies": {
     "cheerio": "^1.2.0",
     "dotenv": "^16.6.1",
-    "meilisearch": "^0.45.0",
+    "meilisearch": "^0.64.2",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3"
   }
 }

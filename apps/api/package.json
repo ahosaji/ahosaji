@@ -13,26 +13,26 @@
     "test": "node --import tsx --test test/*.test.ts ops-test/*.test.ts"
   },
   "dependencies": {
-    "@fastify/cors": "^11.4.1",
-    "@fastify/helmet": "^13.2.0",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.1",
     "@fastify/rate-limit": "^10.3.0",
-    "@fastify/sensible": "^6.0.7",
+    "@fastify/sensible": "^6.0.8",
     "@fastify/static": "^10.1.10",
     "@graphql-tools/schema": "^10.1.5",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "ajv": "^8.20.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "fastify-plugin": "^5.1.0",
     "graphql": "^16.15.0",
     "graphql-yoga": "^5.24.6",
-    "meilisearch": "^0.45.0",
+    "meilisearch": "^0.64.2",
     "pg": "^8.23.1",
     "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3"
   }
 }
